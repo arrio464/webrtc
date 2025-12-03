@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b8e4dab_936d9016",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5508
+      },
+      "writtenOn": "2025-12-03T16:50:23Z",
+      "side": 1,
+      "message": "something that could be addressed in a follow up",
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b0815ae6_1acf0ad4",
+        "filename": "agents/prompts/common.minimal.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 5508
+      },
+      "writtenOn": "2025-12-03T16:50:23Z",
+      "side": 1,
+      "message": "future updates could include iwyu and gn checks.",
+      "range": {
+        "startLine": 52,
+        "startChar": 47,
+        "endLine": 52,
+        "endChar": 54
+      },
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd2ba405_9dc2f10c",
+        "filename": "agents/prompts/knowledge_base.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 5508
+      },
+      "writtenOn": "2025-12-03T16:50:23Z",
+      "side": 1,
+      "message": "`base` is not a webrtc namespace. and the chcomium concepts don\u0027t apply in WebRTC. Here we could have something about TaskQueue.\nAlso, I\u0027ve noticed that Gemini will sometimes default to rtc and cricket namespaces. We could correct that here and explicitly say that webrtc C++ types are in the webrtc namespace, \"cricket\" and \"rtc\" namespace do not exist anymore.",
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    }
+  ]
+}
