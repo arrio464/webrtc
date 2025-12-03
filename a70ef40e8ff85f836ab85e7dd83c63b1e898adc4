@@ -98,6 +98,24 @@
       "parentUuid": "bd2ba405_9dc2f10c",
       "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
       "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "39666b41_6a86ab1b",
+        "filename": "agents/prompts/knowledge_base.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 5077
+      },
+      "writtenOn": "2025-12-03T17:16:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c0cb73cf_7fa534f6",
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
     }
   ]
 }
