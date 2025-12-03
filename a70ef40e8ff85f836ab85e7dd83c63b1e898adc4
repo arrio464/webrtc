@@ -41,6 +41,30 @@
       "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbe1b6d1_46537111",
+        "filename": "agents/prompts/common.minimal.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 5077
+      },
+      "writtenOn": "2025-12-03T17:12:40Z",
+      "side": 1,
+      "message": "Absolutely!",
+      "parentUuid": "b0815ae6_1acf0ad4",
+      "range": {
+        "startLine": 52,
+        "startChar": 47,
+        "endLine": 52,
+        "endChar": 54
+      },
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd2ba405_9dc2f10c",
@@ -54,6 +78,24 @@
       "writtenOn": "2025-12-03T16:50:23Z",
       "side": 1,
       "message": "`base` is not a webrtc namespace. and the chcomium concepts don\u0027t apply in WebRTC. Here we could have something about TaskQueue.\nAlso, I\u0027ve noticed that Gemini will sometimes default to rtc and cricket namespaces. We could correct that here and explicitly say that webrtc C++ types are in the webrtc namespace, \"cricket\" and \"rtc\" namespace do not exist anymore.",
+      "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
+      "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0cb73cf_7fa534f6",
+        "filename": "agents/prompts/knowledge_base.md",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 5077
+      },
+      "writtenOn": "2025-12-03T17:12:40Z",
+      "side": 1,
+      "message": "I\u0027m wondering whether this file should exist at all? Everyone would benefit if these things were instead written down in the general docs for the library. It might be worth keeping around for things that are nuggets of wisdom primarily for agents, like the stuff below, about debugging.\n\nAnyway, removed the blatantly wrong text.",
+      "parentUuid": "bd2ba405_9dc2f10c",
       "revId": "a70ef40e8ff85f836ab85e7dd83c63b1e898adc4",
       "serverId": "58829da1-049c-39fb-b951-ebdcd0984767"
     }
